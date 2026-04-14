@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEGAN FOX • Hollywood Icon</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap');
+        
+        :root {
+            --black: #0a0a0a;
+            --red: #c8102e;
+            --gold: #d4af37;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0a;
+            color: #ffffff;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(12px);
+            z-index: 1000;
+            border-bottom: 1px solid #333;
+        }
+        
+        nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            color: var(--red);
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 40px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: var(--red);
+        }
+        
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.75)), 
+                        url('https://images.unsplash.com/photo-1609342122563-0c6c3f1c1f5d?w=2000') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+        }
+        
+        .hero-content {
+            max-width: 900px;
+            padding: 0 20px;
+        }
+        
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 110px;
+            line-height: 1;
+            margin-bottom: 10px;
+            letter-spacing: -4px;
+            text-transform: uppercase;
+        }
+        
+        .hero .subtitle {
+            font-size: 26px;
+            color: var(--red);
+            margin-bottom: 30px;
+            letter-spacing: 6px;
+            font-weight: 500;
+        }
+        
+        .scroll-btn {
+            position: absolute;
+            bottom: 60px;
+            font-size: 14px;
+            letter-spacing: 4px;
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 20% { transform: translateY(0); }
+            50% { transform: translateY(20px); }
+            100% { transform: translateY(0); }
+        }
+        
+        section {
+            padding: 120px 0;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+        
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 58px;
+            text-align: center;
+            margin-bottom: 70px;
+            color: var(--red);
+        }
+        
+        .about {
+            background: #111;
+        }
+        
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+        
+        .about-text p {
+            font-size: 18px;
+            margin-bottom: 25px;
+            color: #ddd;
+        }
+        
+        .about-img {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 30px 70px rgba(200, 16, 46, 0.3);
+        }
+        
+        .about-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+        
+        .about-img:hover img {
+            transform: scale(1.1);
+        }
+        
+        .filmography {
+            background: #0a0a0a;
+        }
+        
+        .movies {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 35px;
+        }
+        
+        .movie-card {
+            background: #1a1a1a;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: all 0.4s;
+        }
+        
+        .movie-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 50px rgba(200, 16, 46, 0.25);
+        }
+        
+        .movie-card img {
+            width: 100%;
+            height: 360px;
+            object-fit: cover;
+        }
+        
+        .movie-info {
+            padding: 20px;
+        }
+        
+        .movie-info h3 {
+            font-size: 20px;
+            margin-bottom: 6px;
+        }
+        
+        .movie-info p {
+            color: #aaa;
+            font-size: 15px;
+        }
+        
+        .facts {
+            background: #111;
+            padding: 100px 0;
+        }
+        
+        .facts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 40px;
+            text-align: center;
+        }
+        
+        .fact-item {
+            background: #1a1a1a;
+            padding: 40px 20px;
+            border-radius: 15px;
+        }
+        
+        .fact-item h3 {
+            font-size: 42px;
+            color: var(--red);
+            margin-bottom: 10px;
+        }
+        
+        footer {
+            background: #000;
+            padding: 90px 40px 50px;
+            text-align: center;
+        }
+        
+        .social-links a {
+            color: #fff;
+            font-size: 26px;
+            margin: 0 18px;
+            transition: all 0.3s;
+        }
+        
+        .social-links a:hover {
+            color: var(--red);
+            transform: scale(1.2);
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <nav>
+            <div class="logo">MEGAN FOX</div>
+            <div class="nav-links">
+                <a href="#sobre">Sobre</a>
+                <a href="#filmes">Filmes</a>
+                <a href="#fatos">Fatos</a>
+                <a href="#">Galeria</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>MEGAN FOX</h1>
+            <p class="subtitle">ATRAIZ • ÍCONE • LEGENDA</p>
+            <p style="font-size: 21px; max-width: 620px; margin: 0 auto;">
+                Uma das atrizes mais desejadas e talentosas de Hollywood.
+            </p>
+        </div>
+        <div class="scroll-btn">↓ DESCUBRA MAIS</div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <h2>Sobre Megan Fox</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p><strong>Megan Denise Fox</strong> (nascida em 16 de maio de 1986) é uma atriz e modelo americana. Ela ganhou fama mundial com o papel de Mikaela Banes na franquia <strong>Transformers</strong> (2007–2009).</p>
+                    <p>Conhecida por sua beleza impressionante e presença marcante nas telas, Megan já estrelou grandes sucessos como <em>Jennifer's Body</em>, <em>Teenage Mutant Ninja Turtles</em> e <em>The Expendables</em>.</p>
+                    <p>Além do cinema, ela é um ícone da moda e da cultura pop, frequentemente aparecendo em listas das mulheres mais sexy do mundo. Atualmente, continua atuando em projetos de Hollywood e séries.</p>
+                </div>
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1609342122563-0c6c3f1c1f5d?w=800" alt="Megan Fox">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FILMOGRAFIA -->
+    <section id="filmes" class="filmography">
+        <div class="container">
+            <h2>Principais Filmes</h2>
+            <div class="movies">
+                <div class="movie-card">
+                    <img src="https://picsum.photos/id/1015/600/800" alt="Transformers">
+                    <div class="movie-info">
+                        <h3>Transformers (2007)</h3>
+                        <p>Mikaela Banes</p>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://picsum.photos/id/201/600/800" alt="Jennifer's Body">
+                    <div class="movie-info">
+                        <h3>Jennifer's Body (2009)</h3>
+                        <p>Jennifer Check</p>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://picsum.photos/id/866/600/800" alt="TMNT">
+                    <div class="movie-info">
+                        <h3>TMNT: Fora das Sombras (2016)</h3>
+                        <p>April O'Neil</p>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://picsum.photos/id/870/600/800" alt="Subservience">
+                    <div class="movie-info">
+                        <h3>Subservience (2024)</h3>
+                        <p>Atuação recente</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FATOS -->
+    <section id="fatos" class="facts">
+        <div class="container">
+            <h2>Fatos Marcantes</h2>
+            <div class="facts-grid">
+                <div class="fact-item">
+                    <h3>2007</h3>
+                    <p>Explosão de fama com Transformers</p>
+                </div>
+                <div class="fact-item">
+                    <h3>4x</h3>
+                    <p>Eleita uma das mulheres mais sexy do mundo pela FHM e Maxim</p>
+                </div>
+                <div class="fact-item">
+                    <h3>2</h3>
+                    <p>Filhos com Brian Austin Green</p>
+                </div>
+                <div class="fact-item">
+                    <h3>38</h3>
+                    <p>Idade (2026)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="logo" style="font-size: 48px; margin-bottom: 30px; color: var(--red);">MEGAN FOX</div>
+            <p style="margin-bottom: 40px; font-size: 18px; max-width: 600px; margin-left: auto; margin-right: auto;">
+                "Eu sou uma pessoa muito intensa. Eu não faço nada pela metade."
+            </p>
+            
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+                <a href="#">IMDb</a>
+            </div>
+            
+            <p style="margin-top: 70px; font-size: 14px; color: #555;">
+                Site fan-made • Criado em HTML + CSS
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
